@@ -35,7 +35,7 @@ Do not retry, do not diagnose — just move to step 3.
 Otherwise use the same `search` / `vector_search` / `get` calls via the Pi endpoint:
 - qmd Pi: http://100.126.32.4:3100/mcp (Tailscale, streamable HTTP transport)
 
-**3. graphify** (if both qmd instances return no relevant results and `graphify-out/graph.json` exists):
+**3. graphify** (if `graphify-out/graph.json` exists):
 → `graphify query "<question>"` — scoped subgraph for structural/relational questions
 → `graphify path "<A>" "<B>"` — relationship between two entities
 → `graphify explain "<concept>"` — focused concept summary
@@ -45,5 +45,3 @@ Otherwise use the same `search` / `vector_search` / `get` calls via the Pi endpo
 - You need uncommitted changes not yet in the index
 - A specific file was already identified by qmd and you need its full content
 - All above steps returned nothing useful
-QMDSECTION
-```

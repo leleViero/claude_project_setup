@@ -50,10 +50,10 @@ copy used by Claude Code in this repository (see `CLAUDE.md`).
 
 ## Architecture
 
-10 folders under `src/skills/`:
+1 folder under `src/skills/` named `lele-sp` with all skills under the same folder as they do not have any support asset nor script assigned:
 
 ```
-src/skills/
+src/skills/lele-sp
   lelesp-shared/
     conventions.md
   lelesp-help/SKILL.md
@@ -70,10 +70,6 @@ src/skills/
 `lelesp-shared/` is not itself invocable (no `SKILL.md`) — it's a plain
 reference folder that the other 9 skills point to.
 
-After the `src/skills/` versions are complete, the same 10 folders are copied
-verbatim into `.claude/skills/` so the family is active in this repository,
-mirroring the existing `src/commands/` → `.claude/commands/` pattern used for
-the git-flow commands.
 
 ### `lelesp-shared/conventions.md`
 
@@ -164,8 +160,7 @@ checks after building:
 ## Rollout steps
 
 1. Write `lelesp-shared/conventions.md`.
-2. Write the 9 `SKILL.md` files in `src/skills/`.
-3. Copy the whole `lelesp-*` family into `.claude/skills/`.
-4. Leave `src/commands/lelesp.*.md` in place — user deletes manually once
+2. Write the 9 `SKILL.md` files in `src/skills/lele-sp`.
+3. Leave `src/commands/lelesp.*.md` in place — user deletes manually once
    satisfied.
-5. Run the verification checks above.
+4. Run the verification checks above.
