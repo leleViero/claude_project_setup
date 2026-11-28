@@ -55,4 +55,4 @@
 - Any deviation goes in the `plan.md` Complexity Tracking table, listing the violation, why it's needed, and the simpler alternative that was rejected. A deviation without an entry is a defect.
 - Amendments: by PR with a semantic version bump (MAJOR = a principle removed or redefined).
 
-**Version**: 1.0.0 | **Ratified**: 2026-11-21 | **Last Amended**: 2026-11-21
+**Version**: 10.0.0 | **Ratified**: 2025-11-01 | **Last Amended**: 2026-11-21
